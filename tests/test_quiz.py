@@ -48,10 +48,10 @@ class QuizTest(unittest.TestCase):
 
 
 class DefaultQuizzesTest(unittest.TestCase):
-    def test_at_least_five_valid_quizzes(self):
+    def test_default_quiz_set_is_complete(self):
         quizzes = get_default_quizzes()
-        self.assertGreaterEqual(len(quizzes), 5)  # 미션 요구: 기본 퀴즈 5개 이상
-        self.assertEqual(len(quizzes), 8)  # README에 적은 개수
+        self.assertTrue(quizzes)
+        self.assertEqual(len(quizzes), 8)
         for quiz in quizzes:
             with self.subTest(question=quiz.question):
                 Quiz.from_dict(quiz.to_dict())  # 저장 형식 검사를 통과해야 한다.
