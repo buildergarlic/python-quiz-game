@@ -1,10 +1,6 @@
-"""퀴즈 게임 전체 흐름을 관리하는 QuizGame 클래스.
+"""사용자 선택에 따라 퀴즈를 진행하고 결과를 관리하는 모듈.
 
-QuizGame의 역할
-  - 메뉴 표시와 선택한 기능 실행
-  - 퀴즈 풀기 / 추가 / 목록 / 점수 확인 / 삭제 / 게임 기록
-  - 데이터 저장·불러오기 요청 (실제 파일 처리는 StateStorage가 담당)
-"""
+메뉴와 현재 게임 상태는 QuizGame이, 파일 읽기와 쓰기는 StateStorage가 담당한다."""
 
 import random
 from datetime import datetime
