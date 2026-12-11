@@ -1,4 +1,4 @@
-"""state.json 파일 저장/불러오기를 담당하는 StateStorage 클래스."""
+"""로컬 저장 파일을 읽고 퀴즈와 플레이 기록을 보관하는 모듈."""
 
 import json
 import os
